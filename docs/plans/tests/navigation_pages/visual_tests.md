@@ -11,5 +11,6 @@ Conditions:
 #### NAV-VIS-002: account page visual regression
 Source: Added
 Conditions:
-- Header and nav layout match baseline styling.
+- The Profile header and profile details section match the baseline layout and styling.
+- The "Member since" label and localized creation date remain readable at supported viewport widths, including long localized date strings.
 

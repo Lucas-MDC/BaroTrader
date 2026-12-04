@@ -35,3 +35,12 @@ Source: Added
 Conditions:
 - An authenticated user visiting `/login` is redirected to `/account`.
 
+<a id="nav-e2e-006"></a>
+#### NAV-E2E-006: authenticated profile creation date
+Source: Added
+Conditions:
+- Opening or reloading `/account` with a valid session displays the creation date returned for the authenticated user by `/api/session`.
+- The `<time datetime>` value matches the persisted creation timestamp for that user.
+- Two users with distinct creation timestamps each see their own timestamp when authenticated separately.
+- The profile creation date is not visible to an unauthenticated user.
+

@@ -15,8 +15,14 @@ Conditions:
 - Buttons are focusable via keyboard.
 
 <a id="nav-a11y-003"></a>
-#### NAV-A11Y-003: navigation semantics
+#### NAV-A11Y-003: retired account navigation semantics
+Retired: The account page no longer renders the navigation list described by this plan.
+
+<a id="nav-a11y-004"></a>
+#### NAV-A11Y-004: profile details semantics
 Source: Added
 Conditions:
-- Navigation items live inside a <nav> element with a list structure.
+- The profile details section is labelled by its visible heading.
+- The account creation date is presented in a semantic `<time>` element with a machine-readable `datetime` value.
+- The visible label identifies the timestamp as the account creation date ("Member since").
 
